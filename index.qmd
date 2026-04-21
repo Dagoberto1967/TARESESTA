@@ -63,7 +63,7 @@ body{
 </style>
 ```
 
-# .Cargar paquetes
+# .Cargar paquete
 
 ```{r}
 ipak <- function(pkg){
